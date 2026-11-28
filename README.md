@@ -13,7 +13,7 @@ also where you administer it.
 On Boson, your identity is a key pair you hold, not an account a server holds for you. A super node
 (your *home node*) hosts your account and services, but it never sees your user key.
 
-- **Status:** early release (0.2.1); see the [CHANGELOG](CHANGELOG.md). Runs on Android 13 (API 33)
+- **Status:** early release (0.3.0); see the [CHANGELOG](CHANGELOG.md). Runs on Android 13 (API 33)
   and later.
 - **Languages:** English, Simplified Chinese.
 
@@ -59,8 +59,9 @@ The app has four tabs: **Identity**, **Devices**, **Security** and **Settings**.
 
 **Administration** (for node administrators)
 - Become a node's administrator by scanning the code its console shows.
-- The Dashboard: the node's overview, users, plans, federation and blacklist. It works in admin mode:
-  a 10-minute session issued with your user key, which ends when you leave the page.
+- The Dashboard: the node's overview, users, plans, federation (nodes, proposals, activity and
+  hosts) and blacklist. It works in admin mode: a 10-minute session issued with your user key, which
+  ends when you leave the page.
 
 **Settings**
 - Theme and language, this phone (moving the identity to a new phone, removing it), and about.

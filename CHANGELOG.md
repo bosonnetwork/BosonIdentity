@@ -4,7 +4,10 @@ All notable changes to Boson Identity are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Boson Identity is pre-1.0: until 1.0,
 minor versions may change its storage and the requests other apps make to it.
 
-## Unreleased
+## 0.3.0 (2026-11-28)
+
+Built on the Boson Network stack 3.2.1. Requires Android 13 (API 33) or later. Federation
+administration requires a Boson super node running 3.2.1 or later.
 
 ### Administration
 
