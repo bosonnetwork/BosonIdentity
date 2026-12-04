@@ -66,7 +66,7 @@
     <string name="dev_approve_scan_body">On the new device, choose to join with a device you already have. Scan the code it shows, or paste its text.</string>
     <string name="dev_approve_camera">Use the camera</string>
     <string name="dev_approve_paste_label">Pairing code</string>
-    <string name="dev_approve_paste_hint">Starts with bosonpair:</string>
+    <string name="dev_approve_paste_hint">Starts with boson:pair:1:</string>
     <string name="dev_approve_continue">Continue</string>
     <string name="dev_approve_invalid_code">This isn\'t a pairing code. Scan the code the new device shows, or paste its text.</string>
     <string name="dev_approve_loading">Reading the request...</string>

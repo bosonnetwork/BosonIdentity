@@ -201,6 +201,9 @@ class ApproveDeviceViewModelTest {
         vm.onPastedChange("boson:pair:1:nope")
         vm.submitPasted()
         assertEquals(ApproveStep.SCAN, vm.state.value.step)
+        vm.onScanned(code.replaceFirst("boson:pair:1:", "bosonpair:1:"))
+        assertEquals(ApproveStep.SCAN, vm.state.value.step)
+        assertEquals("not a pairing code", vm.state.value.error)
         coVerify(exactly = 0) { nodes.deviceClient(any(), any()) }
     }
 

@@ -54,16 +54,13 @@ import io.bosonnetwork.director.client.SuperNodeCode
 import io.bosonnetwork.identity.core.model.NodeAddress
 import io.bosonnetwork.identity.core.qr.QrScanner
 
-/**
- * What a node's QR code says: `boson:supernode:1:<nodeId>:<url>`, as the portal and Boson Identity show it,
- * or the JSON `{"url": ..., "id": ...}` they showed before, whose id may be missing (then empty here).
- */
+/** The Director URL and node id from a `boson:supernode:1:<nodeId>:<url>` QR code. */
 internal data class ScannedNode(val url: String, val nodeId: String)
 
 /** Reads a node's QR code; null when [text] is not one. */
 internal fun scannedNode(text: String): ScannedNode? {
     val code = SuperNodeCode.parse(text).orElse(null) ?: return null
-    return ScannedNode(code.url, code.nodeId.map { it.toBase58String() }.orElse(""))
+    return ScannedNode(code.url, code.nodeId.orElseThrow().toBase58String())
 }
 
 /** A typed node address, checked: the node to ask, or what is wrong with it. */

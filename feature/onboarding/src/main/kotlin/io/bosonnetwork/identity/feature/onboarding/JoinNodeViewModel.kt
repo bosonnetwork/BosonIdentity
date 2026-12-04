@@ -119,7 +119,7 @@ class JoinNodeViewModel @Inject constructor(
     // The scanner repeats the same payload every frame; act on the first one only.
     private var lastScanned: String? = null
 
-    /** A node's QR code: `{"url": ..., "id": ...}`, as the node's home page and the portal show it. */
+    /** A super-node QR code, as shown by the node's home page and the portal. */
     fun onScanned(text: String) {
         if (text == lastScanned) return
         lastScanned = text

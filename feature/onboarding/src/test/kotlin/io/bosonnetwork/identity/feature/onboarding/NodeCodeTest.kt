@@ -27,7 +27,7 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test
 
-/** A node's QR code, in the form the portal and Boson Identity show now, and the JSON they showed before. */
+/** A node's QR code, as shown by the portal and Boson Identity. */
 class NodeCodeTest {
     private val nodeId = Id.random().toString()
 
@@ -40,9 +40,9 @@ class NodeCodeTest {
     }
 
     @Test
-    fun `the JSON code from before is still read, with or without its id`() {
-        assertEquals(ScannedNode("https://node.example", nodeId), scannedNode("""{"url":"https://node.example","id":"$nodeId"}"""))
-        assertEquals(ScannedNode("http://10.0.2.2:8080", ""), scannedNode("""{"url":"http://10.0.2.2:8080"}"""))
+    fun `old JSON codes are rejected with or without a node id`() {
+        assertNull(scannedNode("""{"url":"https://node.example","id":"$nodeId"}"""))
+        assertNull(scannedNode("""{"url":"http://10.0.2.2:8080"}"""))
     }
 
     @Test
